@@ -2,11 +2,14 @@
 
 ### 👨‍💻 About Me
 - 🎓 **Computer Science Student**
-- 🌐 **Web Developer** & **FiveM / Game Server Developer**
+- ⚙️ **Backend & Distributed Systems Developer**
+- 💻 **Software & Full-Stack Engineer**
+- 🤖 **Computer Vision & Applied AI Developer**
+- 📱 **Mobile & UI Developer**
 - 🎨 **Graphic Designer**
-- 🛠️ Tech Stack & Languages: **Go**, **Python**, **Java**, **C**
-- 🪪 X (Twitter): [@Senudaakmeemana](https://x.com/Senudaakmeemana)
+- 🌐 X (Twitter): [@Senudaakmeemana](https://x.com/Senudaakmeemana)
 
-### 🛠️ Languages & Tools
-- **Languages:** Go, Python, Java, C
-- **Specializations:** Web Development, FiveM Server Architecture, Graphic Design
+### 🛠 Languages & Tools
+- **Languages:** Go, Python, Java, C, TypeScript
+- **Frameworks & Tools:** React, Flutter, PyTorch, YOLOv8, Apache Kafka, PostgreSQL with pgvector
+- **Specializations:** Distributed & Backend Systems, Computer Vision, Web Development, FiveM / Game Server Architecture, Graphic Design
